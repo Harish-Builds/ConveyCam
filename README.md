@@ -1,7 +1,7 @@
 # PiCapture Trigger
 
 PiCapture Trigger is a Raspberry Pi–based image capture and logging system, typically used for conveyor belt food processing or other industrial automation tasks.  
-It uses a USB webcam to capture an image when an input signal (or manual trigger) is received, and logs each capture in an Excel file with an embedded thumbnail.
+It uses a USB webcam to capture an image when an input signal (or manual trigger) is received, and logs each capture in an Excel file with an date and timestamp.
 
 ## Features
 
